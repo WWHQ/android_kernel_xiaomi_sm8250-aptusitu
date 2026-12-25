@@ -338,9 +338,7 @@ build_target() {
             -e BINDER_PRIO \
             -d REKERNEL \
             -d REKERNEL_NETWORK \
-            -e VPNHIDE \
-            -d TOUCHSCREEN_FTS \
-            -d TOUCHSCREEN_FTS_FOD
+            -e VPNHIDE 
     fi
 
     # 4. AOSP configurations
