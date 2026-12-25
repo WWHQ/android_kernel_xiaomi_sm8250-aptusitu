@@ -190,7 +190,8 @@ echo "[*] AnyKernel3 adjusted successfully."
 # new kernel is silently ignored (flash reports success but version unchanged).
 bash "$(dirname "$0")/patch_ak3.sh" "anykernel/anykernel.sh"
 echo "==========================================="
-
+# 防cas LTO链接阶段撞符号
+scripts/config --file out/.config -d TOUCHSCREEN_FTS -d TOUCHSCREEN_FTS_FOD
 # ==========================================
 # Modular Build Function
 # ==========================================
