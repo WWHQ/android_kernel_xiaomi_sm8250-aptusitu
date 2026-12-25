@@ -337,7 +337,7 @@ build_target() {
             -e BINDER_OPT \
             -e KPERFEVENTS \
             -e PERF_HUMANTASK \
-            -d SHADOW_CALL_STACK \
+            -e SHADOW_CALL_STACK \
             -e XIAOMI_MIUI \
             -d MI_MEMORY_SYSFS \
             -e TASK_DELAY_ACCT \
