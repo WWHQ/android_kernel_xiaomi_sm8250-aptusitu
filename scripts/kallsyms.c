@@ -199,6 +199,7 @@ static int symbol_valid(struct sym_entry *s)
 	/* KernelSU / susfs symbols, will be removed in compile time when the feature is enabled. */
 	static const char * const ksu_susfs_prefixes[] = {
 		"__initcall__kmod_kernelsu__355_187_kernelsu_init6",
+		"__initcall_206_352_kernelsu_init6",
 		"__kcfi_typeid_allowed_for_su",
 		"__kcfi_typeid_always_allow",
 		"__kcfi_typeid_apply_kernelsu_rules",
