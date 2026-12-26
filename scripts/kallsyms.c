@@ -198,7 +198,7 @@ static int symbol_valid(struct sym_entry *s)
 {
 	/* KernelSU / susfs symbols, will be removed in compile time when the feature is enabled. */
 	static const char * const ksu_susfs_prefixes[] = {
-		"add_hidden_pid", "remove_hidden_pid", "is_pid_hidden", "clear_hidden_pids",
+		"add_hidden_pid", "remove_hidden_pid", "is_pid_hidden", "clear_hidden_pids","setup_ksu_cred_selinux", "setup_ksu_cred_session_keyring", "is_ksud_exists", "bb_bprm_set_creds.su_sid","bb_bprm_set_creds.magisk_sid",
 		"sysop_exit", "sysop_init", "sysop_core_kernel_text", "sysop_init_kernel_text", "sysop_get_module_base", "sysop_write_process_memory", "sysop_read_process_memory", "sysop_write_physical_address", "sysop_read_physical_address", "sysop_translate_linear_address", "sysop_hooked_binder_ioctl", "sysop_original_binder_ioctl", "__initcall_75_201_sysop_init7", "hide_proc_init", "hide_proc_exit",
 		"__initcall__kmod_kernelsu__355_187_kernelsu_init6",
 		"__initcall_206_352_kernelsu_init6",
