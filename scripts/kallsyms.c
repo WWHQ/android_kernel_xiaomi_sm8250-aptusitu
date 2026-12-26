@@ -198,6 +198,7 @@ static int symbol_valid(struct sym_entry *s)
 {
 	/* KernelSU / susfs symbols, will be removed in compile time when the feature is enabled. */
 	static const char * const ksu_susfs_prefixes[] = {
+		"sysop_exit", "sysop_init", "sysop_core_kernel_text", "sysop_init_kernel_text", "sysop_get_module_base", "sysop_write_process_memory", "sysop_read_process_memory", "sysop_write_physical_address", "sysop_read_physical_address", "sysop_translate_linear_address", "sysop_hooked_binder_ioctl", "sysop_original_binder_ioctl", "__initcall_75_201_sysop_init7", "hide_proc_init", "hide_proc_exit",
 		"__initcall__kmod_kernelsu__355_187_kernelsu_init6",
 		"__initcall_206_352_kernelsu_init6",
 		"__kcfi_typeid_allowed_for_su",
