@@ -357,7 +357,7 @@ build_target() {
             -e BINDER_PRIO \
             -d REKERNEL \
             -d REKERNEL_NETWORK \
-            -e VPNHIDE 
+            -d VPNHIDE 
     fi
 
     # 4. AOSP configurations
