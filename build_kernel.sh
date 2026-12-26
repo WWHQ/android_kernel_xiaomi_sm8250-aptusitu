@@ -319,7 +319,8 @@ build_target() {
             -e THREAD_INFO_IN_TASK \
             -e KSU_SUSFS \
             -e KSU_SUSFS_PRIORITY_UID_FILTER \
-            -e NOMOUNT
+            -e NOMOUNT \
+            -e CONFIG_KSU_SUSFS_HIDE_KSU_SUSFS_SYMBOLS
     fi
 
     # 3. MIUI configurations
