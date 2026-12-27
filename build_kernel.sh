@@ -323,6 +323,18 @@ build_target() {
             -e CONFIG_KSU_SUSFS_HIDE_KSU_SUSFS_SYMBOLS
     fi
 
+    # 关闭 kprobe / kretprobe（动态断点插桩）
+    scripts/config --file ${OUT_DIR}/.config \
+      -d CONFIG_KPROBES \
+      -d CONFIG_KPROBES_ON_FTRACE \
+      -d CONFIG_KPROBE_EVENTS \
+      -d CONFIG_FUNCTION_TRACER \
+      -d CONFIG_FUNCTION_GRAPH_TRACER \
+      -d CONFIG_DYNAMIC_FTRACE \
+      -d CONFIG_FTRACE \
+      -d CONFIG_TRACING \
+      -d CONFIG_STACK_TRACER
+
     # 3. MIUI configurations
     if [ "$OS_TYPE" == "miui" ]; then
         echo "[*] Injecting MIUI specific configurations..."
