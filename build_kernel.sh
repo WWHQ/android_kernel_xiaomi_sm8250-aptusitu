@@ -324,7 +324,7 @@ build_target() {
     fi
 
     # 关闭 kprobe / kretprobe（动态断点插桩）
-    scripts/config --file ${OUT_DIR}/.config \
+     scripts/config --file ${OUT_DIR}/.config \
       -d CONFIG_KPROBES \
       -d CONFIG_KPROBES_ON_FTRACE \
       -d CONFIG_KPROBE_EVENTS \
@@ -333,7 +333,11 @@ build_target() {
       -d CONFIG_DYNAMIC_FTRACE \
       -d CONFIG_FTRACE \
       -d CONFIG_TRACING \
-      -d CONFIG_STACK_TRACER
+      -d CONFIG_STACK_TRACER \
+      -d CONFIG_IRQSOFF_TRACER \
+      -d CONFIG_PREEMPT_TRACER \
+      -d CONFIG_BPF_LSM \
+      -d CONFIG_BPF_EVENTS
 
     # 3. MIUI configurations
     if [ "$OS_TYPE" == "miui" ]; then
