@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-2.0
 VERSION = 4
 PATCHLEVEL = 19
-SUBLEVEL = 325
+SUBLEVEL = 157
 EXTRAVERSION =
 NAME = "People's Front"
 
@@ -25,6 +25,9 @@ unexport LC_ALL
 LC_COLLATE=C
 LC_NUMERIC=C
 export LC_COLLATE LC_NUMERIC
+
+export KBUILD_BUILD_VERSION=1
+export KBUILD_BUILD_TIMESTAMP="Mon Mar 25 06:12:26 UTC 2024"
 
 # Avoid interference with shell env settings
 unexport GREP_OPTIONS
