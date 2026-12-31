@@ -337,7 +337,7 @@ build_target() {
             -e MIHW \
             -e PACKAGE_RUNTIME_INFO \
             -e BINDER_OPT \
-            -d KPERFEVENTS \
+            -e KPERFEVENTS \
             -e PERF_HUMANTASK \
             -d SHADOW_CALL_STACK \
             -e XIAOMI_MIUI \
@@ -348,17 +348,17 @@ build_target() {
             -e BOOTUP_RECLAIM \
             -e MI_RECLAIM \
             -e RTMM \
-            -d MILLET_CGROUP \
-            -d MILLET_SIG \
-            -d MILLET_BINDER \
-            -d MILLET_PKG \
-            -d MILLET_BINDER_GKI \
-            -d MILLET_CORE \
-            -d MILLET_HS \
+            -e MILLET_CGROUP \
+            -e MILLET_SIG \
+            -e MILLET_BINDER \
+            -e MILLET_PKG \
+            -e MILLET_BINDER_GKI \
+            -e MILLET_CORE \
+            -e MILLET_HS \
             -e BINDER_PRIO \
             -d REKERNEL \
             -d REKERNEL_NETWORK \
-            -d VPNHIDE 
+            -e VPNHIDE 
     fi
 
     # 4. AOSP configurations
