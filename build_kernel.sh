@@ -337,7 +337,7 @@ build_target() {
             -e MIHW \
             -e PACKAGE_RUNTIME_INFO \
             -e BINDER_OPT \
-            -e KPERFEVENTS \
+            -d KPERFEVENTS \
             -e PERF_HUMANTASK \
             -d SHADOW_CALL_STACK \
             -e XIAOMI_MIUI \
